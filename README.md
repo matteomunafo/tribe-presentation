@@ -2,10 +2,10 @@
 
 **Matteo Munafò**
 
-Work in progress — December 2026
+Work in progress — 14th December 2026
 
-[Read the paper (PDF)](TribePresentations.pdf)
+[Read the paper (PDF)](Model_Independence.pdf) · [LaTeX source (ZIP)](TribePresentations.zip)
 
 ## Abstract
 
-Insert the abstract here.
+Tribes with strict univalent universes presenting an \infty-topos are a contractible space.
