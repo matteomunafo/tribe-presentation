@@ -4,7 +4,7 @@
 
 Work in progress — 14th December 2026
 
-[Read the paper (PDF)](Model_Independence.pdf) · [LaTeX source (ZIP)](TribePresentations.zip)
+[Read the paper (PDF)](MI.pdf) · [LaTeX source (ZIP)](TribePresentations.zip)
 
 ## Abstract
 
