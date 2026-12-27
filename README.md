@@ -2,7 +2,7 @@
 
 **Matteo Munafò**
 
-Work in progress — 14th December 2026
+Work in progress — 27th December 2026
 
 [Read the paper (PDF)](MI.pdf) · [LaTeX source (ZIP)](TribePresentations.zip)
 
